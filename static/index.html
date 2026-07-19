@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eleven Madison Park Q&A Bot</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="chat-panel" aria-label="Eleven Madison Park chatbot">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Restaurant RAG Assistant</p>
+            <h1>Eleven Madison Park Q&A</h1>
+          </div>
+          <div class="status" id="status">Ready</div>
+        </header>
+
+        <div class="messages" id="messages" aria-live="polite">
+          <article class="message assistant">
+            <div class="avatar">EMP</div>
+            <div class="bubble">Ask me about menus, reservations, hours, dress code, gift cards, private dining, Magic Farms, or the EMP team.</div>
+          </article>
+        </div>
+
+        <div class="examples" aria-label="Example questions">
+          <button type="button">What are the menu options and prices?</button>
+          <button type="button">What is Magic Farms?</button>
+          <button type="button">Do they have a dress code?</button>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="question">Question</label>
+          <textarea id="question" rows="2" placeholder="Ask about Eleven Madison Park..." required></textarea>
+          <button type="submit" id="send-button">Send</button>
+        </form>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
